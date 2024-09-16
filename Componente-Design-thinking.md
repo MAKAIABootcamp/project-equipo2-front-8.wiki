@@ -41,22 +41,22 @@ procesos de selección.
 
 **Características del MVP**
 
-• Simulación de entrevistas <br> 
+• Simulación de entrevistas <br> <br>
 Preguntas escritas: Los usuarios pueden responder preguntas predeterminadas (típicas en 
 entrevistas laborales) a través de un formulario. <br>
 Evaluación de respuestas: Sistema automático que ofrezca retroalimentación escrita básica 
 sobre la calidad de la respuesta, enfocándose en elementos clave como la formalidad, la 
-claridad, y la relevancia. <br>
-• Sección de Consejos <br>
+claridad, y la relevancia. <br> 
+• Sección de Consejos <br> <br>
 Consejos prácticos: Una lista de tips visualmente atractiva para preparar una entrevista (ej. 
 cómo responder preguntas difíciles, vestimenta adecuada). <br>
 Recursos adicionales: Artículos o videos breves sobre cómo mejorar habilidades 
 interpersonales, consejos para comportarse en entrevistas, y manejo de la ansiedad. <br>
-• Interfaz atractiva y moderna <br> 
+• Interfaz atractiva y moderna <br>
 Diseño limpio y profesional: La plataforma debe ser visualmente atractiva, con animaciones 
 suaves y transiciones que hagan la experiencia más dinámica. <br> 
 Colores profesionales: Uso de una paleta de colores sobria pero moderna. <br>
-• Innovación del Proyecto <br>
+• Innovación del Proyecto <br> 
 La facilidad de acceso: Los usuarios tendrán una plataforma de simulación de entrevistas y 
 consejos sin necesidad de un back-end complejo. <br>
 El enfoque en habilidades prácticas: En lugar de solo teoría, el proyecto se centra en cómo 

@@ -39,7 +39,7 @@ La plataforma es una herramienta en línea diseñada para ayudar a jóvenes y ad
 Colombia a mejorar sus habilidades laborales y recibir orientación práctica para enfrentar 
 procesos de selección.  
 
-**Características del MVP **
+**Características del MVP**
 
 • Simulación de entrevistas <br> 
 Preguntas escritas: Los usuarios pueden responder preguntas predeterminadas (típicas en 

@@ -1,4 +1,4 @@
-# Componente Design Thinking 🔎📚
+<div align="center"> <h1> Componente Design Thinking 🔎📚 </h1> </div>
 
 ## **Problemática** 🚨
 

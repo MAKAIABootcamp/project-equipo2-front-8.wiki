@@ -30,7 +30,7 @@ Un framework SCSS para diseñar interfaces de usuario responsivas y personalizab
 
 Bibliotecas para crear y validar formularios en aplicaciones React. <br> <br>
 
-<img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" width="200" height="50" /> <br>
+<img src="https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white" width="200" height="50" /> <br>
 
 Es principalmente usado en el front-end para manejar el estado global de aplicaciones React, también puede interactuar con back-end para manejar datos asíncronos.
 </div>

@@ -26,11 +26,11 @@ Un compilador y servidor de desarrollo rápido para aplicaciones web modernas, a
 
 Un framework SCSS para diseñar interfaces de usuario responsivas y personalizables. <br> <br>
 
-<img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" width="200" /> <br>
+<img src="https://img.shields.io/badge/formik-%2385C1E9.svg?style=for-the-badge&logo=formik&logoColor=white" width="200" /> <img src="https://img.shields.io/badge/yup-%230076D6.svg?style=for-the-badge&logo=yup&logoColor=white" width="200" /> <br>
 
 Bibliotecas para crear y validar formularios en aplicaciones React. <br> <br>
 
-<img src="https://img.shields.io/badge/formik-%2385C1E9.svg?style=for-the-badge&logo=formik&logoColor=white" width="200" /> <img src="https://img.shields.io/badge/yup-%230076D6.svg?style=for-the-badge&logo=yup&logoColor=white" width="200" /> <br>
+<img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" width="200" /> <br>
 
 Es principalmente usado en el front-end para manejar el estado global de aplicaciones React, también puede interactuar con back-end para manejar datos asíncronos.
 </div>

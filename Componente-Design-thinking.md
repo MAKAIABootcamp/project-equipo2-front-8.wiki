@@ -44,5 +44,5 @@ Con simulaciones de entrevistas, sección de tips y estadísticas de empleabilid
 plataforma ofrecerá un apoyo práctico y fácil de usar. Esto permitirá a los usuarios enfocarse en 
 lo más importante: prepararse bien para conseguir empleo.
 
-## **Prototipo**
+## **Prototipo** 👇
 [SkillMate](https://www.figma.com/design/qcnC92XHEBZ9qolHq1VoKs/SkillMate?node-id=0-1&node-type=canvas&t=meC80rMRitEhtdyF-0)

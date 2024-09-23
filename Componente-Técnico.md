@@ -46,6 +46,17 @@ Es una plataforma de Google que incluye hosting, base de datos en tiempo real, a
 
 Una base de datos de documentos NoSQL proporcionada por Firebase, utilizada para almacenar y consultar datos <br> <br>
 
+**Características**: 
+
+- Página Web Dinámica: SkillMate es una página web dinámica que brinda a los usuarios una experiencia fluida.
+- Búsqueda de tips y consejos prácticos sobre cómo prepararse para una entrevista.
+- Filtrar por categorías de los recursos.
+- Plantillas gratuitas para editar tu CV.
+- Simular entrevistas laborales permitiendo a los usuarios practicar preguntas típicas y 
+recibir retroalimentación escrita. 
+
+
+
 
 
 

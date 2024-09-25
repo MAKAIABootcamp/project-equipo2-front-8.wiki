@@ -49,11 +49,13 @@ Una base de datos de documentos NoSQL proporcionada por Firebase, utilizada para
 **Características**: 
 
 - Página Web Dinámica: SkillMate es una página web dinámica que brinda a los usuarios una experiencia fluida.
+- La página contará con un perfil de ingreso que será para el "Participante".
 - Búsqueda de tips y consejos prácticos sobre cómo prepararse para una entrevista.
 - Filtrar por categorías de los recursos.
 - Plantillas gratuitas para editar tu CV.
 - Simular entrevistas laborales permitiendo a los usuarios practicar preguntas típicas y 
 recibir retroalimentación escrita. 
+
 
 
 
